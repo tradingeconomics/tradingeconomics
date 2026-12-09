@@ -34,7 +34,7 @@ func ForecastCountry(country string) {
 }
 
 func ForecastMarkets(market string) {
-	resp, err := http.Get(fmt.Sprint("http://api.tradingeconomics.com/markets/forecasts/",market,"?c=", apikey))
+	resp, err := http.Get(fmt.Sprint("https://api.tradingeconomics.com/markets/forecasts/",market,"?c=", apikey))
 
 	if err != nil {
 		log.Fatalln(err)

@@ -53,7 +53,7 @@ func MarketsHistorical(symbol string) {
 
 
 func MarketIntraday(symbol string, agr string, start string, end string) {
-	resp, err := http.Get(fmt.Sprint("http://api.tradingeconomics.com/markets/intraday/",symbol,"?agr=",agr,"&d1=",strings.ReplaceAll(start, " ", "%20"),"&d2=",strings.ReplaceAll(end, " ", "%20"),"&c=", apikey))
+	resp, err := http.Get(fmt.Sprint("https://api.tradingeconomics.com/markets/intraday/",symbol,"?agr=",agr,"&d1=",strings.ReplaceAll(start, " ", "%20"),"&d2=",strings.ReplaceAll(end, " ", "%20"),"&c=", apikey))
 
 	if err != nil {
 		log.Fatalln(err)

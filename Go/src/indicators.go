@@ -16,7 +16,7 @@ func main() {
 }
 
 func IndicatorCountryGroup(country string, group string) {
-	resp, err := http.Get(fmt.Sprint("http://api.tradingeconomics.com/country/",country,"?group=",group,"&f=json&c=", apikey))
+	resp, err := http.Get(fmt.Sprint("https://api.tradingeconomics.com/country/",country,"?group=",group,"&f=json&c=", apikey))
 
 	if err != nil {
 		log.Fatalln(err)
