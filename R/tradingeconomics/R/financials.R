@@ -29,7 +29,7 @@ source("R/functions.R")
 
 
 getHistoricalFinancialsData <- function(symbol = NULL, category = NULL , outType = NULL){
-  base <- "http://api.tradingeconomics.com/financials/historical/"
+  base <- "https://api.tradingeconomics.com/financials/historical/"
   df_final = data.frame()
 
   if(is.null(symbol)){
@@ -44,12 +44,8 @@ getHistoricalFinancialsData <- function(symbol = NULL, category = NULL , outType
     url <- paste(symbol, sep = ':' , category )
   }
 
-  print(url)
   apikey_local <- .GlobalEnv$apiKey
-  print(paste('c=',apikey_local, sep = ''))
   url <- paste(base, url, '?c=',apikey_local, sep = '')
-
-  print(url)
 
   url <- URLencode(url)
 
@@ -144,7 +140,6 @@ getFinancialsData <- function(country = NULL, symbol = NULL, outType = NULL){
   print("Attention: If both 'country' and 'symbols' are null or not null at the same time, a full companies list will be provided ")
 
   data_request_url <- paste(url_base_tag,symbol_tag,country_tag,key_tag, sep = '')
-  print(data_request_url)
 
   data_request_url <- URLencode(data_request_url)
 
@@ -209,7 +204,6 @@ getFinancialsCategoryList <- function(outType = NULL){
   df_final = data.frame()
 
   data_request_url <- paste(url_base_tag, key_tag, sep = '')
-  print(data_request_url)
 
   data_request_url <- URLencode(data_request_url)
 
@@ -284,7 +278,6 @@ getFinancialsCategoryList <- function(outType = NULL){
     }
 
     data_request_url <- paste(url_base_tag,category,key_tag, sep = '')
-    print(data_request_url)
 
     data_request_url <- URLencode(data_request_url)
 

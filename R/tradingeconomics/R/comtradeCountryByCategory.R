@@ -61,7 +61,6 @@ getCmtCountryByCategory <- function(country = NULL, type = NULL ,category = NULL
   apikey_local <- .GlobalEnv$apiKey
   url <- str_interp("${url}?c=${apikey_local}")
   url <- str_replace_all(url," ", "%20")
-  print(url)
 
   url <- URLencode(url)
 

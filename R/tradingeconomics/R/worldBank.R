@@ -113,7 +113,6 @@ getWorldBankIndicators <- function(category = NULL, identifier = NULL, series_co
     url <- paste(base,"indicator", collapse = NULL, sep = '/')
     url <- paste(url,  '?c=', apikey_local, sep ='')
     url <- paste(url, paste(URL, collapse = ','), sep = '&url=')
-    print(url)
   }
 
 

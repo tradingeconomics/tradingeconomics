@@ -202,7 +202,6 @@
     }
 
     data_request_url <- paste(url_base_tag,country_tag,discontinuated_tag,key_tag, sep = '')
-    print(data_request_url)
 
 
 

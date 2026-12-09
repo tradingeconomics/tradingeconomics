@@ -36,7 +36,6 @@ getFedReserve <- function(indicator = NULL, category = NULL, outType = NULL){
   apikey_local <- .GlobalEnv$apiKey
   url <- paste(url, '?c=', apikey_local, sep = '')
   
-  print(url)
   url <- URLencode(url)
   request <- GET(url)
 

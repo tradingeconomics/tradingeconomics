@@ -47,7 +47,6 @@ if(!is.null(country) & !is.null(type)){
 apikey_local <- .GlobalEnv$apiKey
 url <- str_interp("${url}?c=${apikey_local}")
 url <- str_replace_all(url," ", "%20")
-print(url)
 
 
 

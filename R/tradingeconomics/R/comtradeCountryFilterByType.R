@@ -57,7 +57,6 @@ getCmtCountryFilterByType <- function(country1 = NULL, country2 = NULL, type = N
   url <- str_interp("${url}?c=${apikey_local}")
   url <- str_interp("${url}&type=${type}")
   url <- str_replace_all(url," ", "%20")
-  print(url)
   
   url <- URLencode(url)
 

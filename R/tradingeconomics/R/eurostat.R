@@ -72,7 +72,6 @@ getEurostatData <- function(lists = NULL, category_group = NULL, category = NULL
     }
   }
   apikey_local <- .GlobalEnv$apiKey
-  print(paste('c=',apikey_local, sep = ''))
   url <- paste(base, url, 'c=',apikey_local, sep = '')
   
   url <- URLencode(url)
@@ -232,7 +231,6 @@ getEurostatCountries <- function(outType = NULL){
   df_final = data.frame()
   
   data_request_url <- paste(url_base_tag,key_tag, sep = '')
-  print(data_request_url)
   
   
   
@@ -301,7 +299,6 @@ getEurostatCategoryGroups <- function(outType = NULL){
   df_final = data.frame()
   
   data_request_url <- paste(url_base_tag,key_tag, sep = '')
-  print(data_request_url)
   
   
   

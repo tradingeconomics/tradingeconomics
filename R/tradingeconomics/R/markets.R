@@ -507,9 +507,6 @@ getMarketsStockDescriptions <- function(symbol = NULL, country = NULL , outType 
 
   api_url_request <- paste(d['url_base'], d['symbol'],d['country'],'?c=', d['key'], sep = '')
 
-  print(api_url_request)
-
-
   api_url_request <- URLencode(api_url_request)
   request <- GET(api_url_request )
 
