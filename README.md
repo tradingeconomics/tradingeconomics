@@ -11,6 +11,14 @@ https://docs.tradingeconomics.com/
 
 #
 
+**AI Agent Skill**
+
+Guidelines for AI agents on how to use the Trading Economics REST API, including endpoint selection, authentication, economic data interpretation and response validation.
+
+[SKILL.md](./SKILL.md)
+
+#
+
 **GitHub Examples**
 
 https://github.com/tradingeconomics/tradingeconomics
