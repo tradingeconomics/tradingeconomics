@@ -2,7 +2,7 @@
 $url = 'https://api.tradingeconomics.com/financials/categories';
 $headers = array(
     "Accept: application/xml",
-    "Authorization: Client pim6s74pyxe51e0:fm8ar0k0gs07krs"
+    "Authorization: Client client:secret"
 );
 $handle = curl_init(); 
 curl_setopt($handle, CURLOPT_URL, $url);
